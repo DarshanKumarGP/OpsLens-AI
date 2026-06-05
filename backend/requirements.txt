@@ -1,10 +1,10 @@
 fastapi
 uvicorn
 sqlalchemy
-easyocr
-opencv-python
+opencv-python-headless
 numpy
 python-multipart
 pillow
 python-dotenv
 google-generativeai
+pytesseract
