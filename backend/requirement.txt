@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+easyocr
+opencv-python
+numpy
+python-multipart
+pillow
+python-dotenv
+google-generativeai
