@@ -195,7 +195,7 @@ Analytics Dashboard
 
 ### Upload Workflow
 
-![Upload](screenshots/upload.png)
+![Upload](screenshots/uplod.png)
 
 ---
 
@@ -335,6 +335,12 @@ https://www.linkedin.com/in/darshankumargp
 ---
 
 ## License
+MIT License
+
+Copyright (c) 2026 Darshan Kumar GP
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files...
 
 This project is developed for educational and demonstration purposes.
 
